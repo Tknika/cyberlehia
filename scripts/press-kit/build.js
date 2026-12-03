@@ -5,7 +5,8 @@
 //
 // Figures are aggregates taken from the organisers' participant workbook
 // ("CyberLehia 2026 Partehartzaile kudeaketa.xlsx"): totals and percentages only, never personal data.
-// Facts about editions, phases and venues come from the website content. Update both each year.
+// Facts about editions, phases and venues come from the website content ("Faseak eta oinarriak" and "4. edizioa"):
+// the format and calendar are the 4th edition's (2027), the figures the last edition's (2026). Update both each year.
 const fs = require("fs");
 const os = require("os");
 const path = require("path");
@@ -53,7 +54,7 @@ const t = {
     lang: "eu",
     docTitle: "CyberLehia · Prentsa-txostena",
     docType: "Prentsa-txostena",
-    date: "2026ko urria",
+    date: "2026ko azaroa",
     dateLabel: "Data",
     subtitle: "Euskadiko Lanbide Heziketako zibersegurtasun lehiaketa",
     web: "cyberlehia.fpeuskadi.eus",
@@ -68,9 +69,9 @@ const t = {
     howTitle: "Nola funtzionatzen du?",
     how: [
       ["Izen-ematea", "Gehienez 1000 parte-hartzaile, 1, 2 edo 3 pertsonako taldeetan."],
-      ["1. sailkatze fasea", "Online CTF: gai eta zailtasun ezberdinetako erronkak."],
-      ["2. sailkatze fasea", "Online CTF, 3 pertsonako taldeetan."],
-      ["Finala", "5 talde onenak: txosten teorikoa (%50) eta Eraso/Defentsa proba aurrez aurre (%50)."],
+      ["1. sailkatze fasea", "Online CTF, hiru mailatako erronkekin (gidatuak, errazak eta aurreratuak). 33 talde onenak (gehienez 100 parte-hartzaile) 2. fasera."],
+      ["2. sailkatze fasea", "Hiru proba, 3 pertsonako taldeetan: <em>Adimen Artifizialari eraso</em>, <em>Bug Bounty</em> eta <em>Dakizunaz harro!</em>"],
+      ["Finala", "5 talde onenak, aurrez aurre: Eraso/Defentsa (%40), ariketa ezezaguna (%40) eta aurreko fase bateko lan baten azalpena epaimahaiaren aurrean (%20)."],
     ],
     orgTitle: "Antolatzaileak",
     numbersTitle: "2026ko edizioa zenbakitan",
@@ -89,20 +90,19 @@ const t = {
         : `<span class="todo">Emakumeen presentzia <strong>%XX</strong> handitu da ${data.womenPrev.year}eko ediziotik.</span>`,
     ],
     topTitle: "Parte-hartzaile gehien izan zituzten ikastetxeak",
-    phasesTitle: "2026ko egutegia",
+    phasesTitle: "2027ko egutegia (4. edizioa)",
     phases: [
-      ["Izen-ematea", "2025/12/15 – 2026/01/20"],
-      ["1. sailkatze fasea", "2026/01/29 – 02/02 · 33 talde onenak 2. fasera"],
-      ["2. sailkatze fasea", "2026/02/05 – 02/09 · 5 talde onenak finalera"],
-      ["Ariketa teorikoa", "2026/02/12 – 02/26"],
-      ["Final handia", "2026/03/05 · Donostia, Tabakalera"],
+      ["Izen-ematea", "2026/12/01 – 2027/01/13"],
+      ["1. sailkatze fasea", "2027/01/14 – 01/18 · 33 talde onenak 2. fasera"],
+      ["2. sailkatze fasea", "2027/02/01 – 02/19 · 5 talde onenak finalera"],
+      ["Final handia", "2027/03/17 · Bilbo"],
     ],
     historyTitle: "Ibilbidea",
     history: [
       ["2024", "1. edizioa", "Finala Bilbon, La Terminalen."],
       ["2025", "2. edizioa", "Finala Bilbon, La Terminalen. Final handian, CTFaz gain, hitzaldiak, tailer teknikoak eta enpresen erakustokiak izan ziren."],
       ["2026", "3. edizioa", `Finala Donostian, Tabakaleran, martxoaren 5ean. ${data.participants} parte-hartzaile eta ${data.teams} talde.`],
-      ["2027", "4. edizioa", "<span class=\"todo\">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.</span>"], // TODO: real text before publishing
+      ["2027", "4. edizioa", "Finala Bilbon, martxoaren 17an. Bigarren fase berria, hiru probarekin: <em>Adimen Artifizialari eraso</em>, <em>Bug Bounty</em> eta <em>Dakizunaz harro!</em>"],
     ],
     resourcesTitle: "Komunikabideentzako baliabideak",
     resources: [
@@ -119,7 +119,7 @@ const t = {
     lang: "es",
     docTitle: "CyberLehia · Dossier de prensa",
     docType: "Dossier de prensa",
-    date: "Octubre de 2026",
+    date: "Noviembre de 2026",
     dateLabel: "Fecha",
     subtitle: "Competición de ciberseguridad de la Formación Profesional de Euskadi",
     web: "cyberlehia.fpeuskadi.eus/es/",
@@ -134,9 +134,9 @@ const t = {
     howTitle: "¿Cómo funciona?",
     how: [
       ["Inscripción", "Máximo 1000 participantes, en equipos de 1, 2 o 3 personas."],
-      ["1ª fase clasificatoria", "CTF online: retos de distinta temática y dificultad."],
-      ["2ª fase clasificatoria", "CTF online, en equipos de 3 personas."],
-      ["Final", "Los 5 mejores equipos: informe teórico (50%) y prueba de Ataque/Defensa presencial (50%)."],
+      ["1ª fase clasificatoria", "CTF online, con retos de tres niveles (guiados, fáciles y avanzados). Los 33 mejores equipos (máximo 100 participantes) pasan a la 2ª fase."],
+      ["2ª fase clasificatoria", "Tres pruebas, en equipos de 3 personas: <em>Ataque a la Inteligencia Artificial</em>, <em>Bug Bounty</em> y <em>¡Presume de lo que sabes!</em>"],
+      ["Final", "Los 5 mejores equipos, en persona: Ataque/Defensa (40%), reto sorpresa (40%) y exposición ante un jurado de un trabajo de una fase anterior (20%)."],
     ],
     orgTitle: "Organizan",
     numbersTitle: "La edición 2026 en cifras",
@@ -155,20 +155,19 @@ const t = {
         : `<span class="todo">La presencia de mujeres ha aumentado un <strong>XX%</strong> respecto a ${data.womenPrev.year}.</span>`,
     ],
     topTitle: "Centros con más participantes",
-    phasesTitle: "Calendario 2026",
+    phasesTitle: "Calendario 2027 (4ª edición)",
     phases: [
-      ["Inscripción", "15/12/2025 – 20/01/2026"],
-      ["1ª fase clasificatoria", "29/01 – 02/02/2026 · los 33 mejores equipos pasan a la 2ª fase"],
-      ["2ª fase clasificatoria", "05/02 – 09/02/2026 · los 5 mejores equipos pasan a la final"],
-      ["Ejercicio teórico", "12/02 – 26/02/2026"],
-      ["Gran final", "05/03/2026 · Donostia, Tabakalera"],
+      ["Inscripción", "01/12/2026 – 13/01/2027"],
+      ["1ª fase clasificatoria", "14/01 – 18/01/2027 · los 33 mejores equipos pasan a la 2ª fase"],
+      ["2ª fase clasificatoria", "01/02 – 19/02/2027 · los 5 mejores equipos pasan a la final"],
+      ["Gran final", "17/03/2027 · Bilbao"],
     ],
     historyTitle: "Trayectoria",
     history: [
       ["2024", "1ª edición", "Final en Bilbao, en La Terminal."],
       ["2025", "2ª edición", "Final en Bilbao, en La Terminal. La gran final incluyó, además del CTF, ponencias, talleres técnicos y expositores de empresas."],
       ["2026", "3ª edición", `Final en Donostia, en Tabakalera, el 5 de marzo. ${data.participants} participantes y ${data.teams} equipos.`],
-      ["2027", "4ª edición", "<span class=\"todo\">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.</span>"], // TODO: real text before publishing
+      ["2027", "4ª edición", "Final en Bilbao, el 17 de marzo. Nueva segunda fase con tres pruebas: <em>Ataque a la Inteligencia Artificial</em>, <em>Bug Bounty</em> y <em>¡Presume de lo que sabes!</em>"],
     ],
     resourcesTitle: "Recursos para medios",
     resources: [
@@ -185,7 +184,7 @@ const t = {
     lang: "en",
     docTitle: "CyberLehia · Press kit",
     docType: "Press kit",
-    date: "October 2026",
+    date: "November 2026",
     dateLabel: "Date",
     subtitle: "Cybersecurity competition for Vocational Training students in the Basque Country",
     web: "cyberlehia.fpeuskadi.eus/en/",
@@ -200,9 +199,9 @@ const t = {
     howTitle: "How does it work?",
     how: [
       ["Registration", "Up to 1000 participants, in teams of 1, 2 or 3."],
-      ["1st qualifying phase", "Online CTF: challenges on different topics and of varying difficulty."],
-      ["2nd qualifying phase", "Online CTF, in teams of 3."],
-      ["Final", "The best 5 teams: theoretical report (50%) and in-person Attack/Defence challenge (50%)."],
+      ["1st qualifying phase", "Online CTF, with challenges on three levels (guided, easy and advanced). The best 33 teams (up to 100 participants) go through to phase 2."],
+      ["2nd qualifying phase", "Three tests, in teams of 3: <em>Attacking Artificial Intelligence</em>, <em>Bug Bounty</em> and <em>Show off what you know!</em>"],
+      ["Final", "The best 5 teams, in person: Attack/Defence (40%), a surprise challenge (40%) and a presentation to a jury of work from an earlier phase (20%)."],
     ],
     orgTitle: "Organisers",
     numbersTitle: "The 2026 edition in numbers",
@@ -221,20 +220,19 @@ const t = {
         : `<span class="todo">The presence of women grew by <strong>XX%</strong> compared with ${data.womenPrev.year}.</span>`,
     ],
     topTitle: "Schools with the most participants",
-    phasesTitle: "2026 calendar",
+    phasesTitle: "2027 calendar (4th edition)",
     phases: [
-      ["Registration", "15/12/2025 – 20/01/2026"],
-      ["1st qualifying phase", "29/01 – 02/02/2026 · the best 33 teams go through to phase 2"],
-      ["2nd qualifying phase", "05/02 – 09/02/2026 · the best 5 teams go through to the final"],
-      ["Theoretical exercise", "12/02 – 26/02/2026"],
-      ["Grand final", "05/03/2026 · Donostia / San Sebastián, Tabakalera"],
+      ["Registration", "01/12/2026 – 13/01/2027"],
+      ["1st qualifying phase", "14/01 – 18/01/2027 · the best 33 teams go through to phase 2"],
+      ["2nd qualifying phase", "01/02 – 19/02/2027 · the best 5 teams go through to the final"],
+      ["Grand final", "17/03/2027 · Bilbao"],
     ],
     historyTitle: "Track record",
     history: [
       ["2024", "1st edition", "Final in Bilbao, at La Terminal."],
       ["2025", "2nd edition", "Final in Bilbao, at La Terminal. Besides the CTF, the grand final included talks, technical workshops and company stands."],
       ["2026", "3rd edition", `Final in Donostia / San Sebastián, at Tabakalera, on 5 March. ${data.participants} participants and ${data.teams} teams.`],
-      ["2027", "4th edition", "<span class=\"todo\">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.</span>"], // TODO: real text before publishing
+      ["2027", "4th edition", "Final in Bilbao, on 17 March. A new second phase with three tests: <em>Attacking Artificial Intelligence</em>, <em>Bug Bounty</em> and <em>Show off what you know!</em>"],
     ],
     resourcesTitle: "Resources for the media",
     resources: [
