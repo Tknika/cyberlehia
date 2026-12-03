@@ -13,11 +13,12 @@
 {{- $n := len .items -}}
 <div class="not-prose">
   {{ with .title }}<p class="eyebrow">{{ . }}</p>{{ end }}
-  <ul role="list" class="mt-6 grid grid-cols-2 gap-x-6 gap-y-8 {{ if eq $n 4 }}lg:grid-cols-4{{ else }}lg:grid-cols-3{{ end }}">
+  <ul role="list" class="mt-6 grid grid-cols-2 gap-x-4 gap-y-8 sm:gap-x-6 {{ if eq $n 4 }}lg:grid-cols-4{{ else }}lg:grid-cols-3{{ end }}">
     {{ range .items }}
-      <li class="flex items-center gap-4">
-        <span class="grid size-12 shrink-0 place-items-center rounded-full border border-cyan/30 bg-cyan/10 text-cyan" aria-hidden="true">
-          <svg class="size-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">{{ index $icons .icon | safeHTML }}</svg>
+      {{/* Below 400px the icon goes above the figure, so long labels ("docentes colaboradores") fit their column. */}}
+      <li class="flex flex-col items-start gap-3 min-[400px]:flex-row min-[400px]:items-center sm:gap-4">
+        <span class="grid size-10 shrink-0 place-items-center sm:size-12 rounded-full border border-cyan/30 bg-cyan/10 text-cyan" aria-hidden="true">
+          <svg class="size-5 sm:size-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">{{ index $icons .icon | safeHTML }}</svg>
         </span>
         <p class="flex min-w-0 flex-col">
           <span class="block font-display text-3xl font-bold leading-none text-white sm:text-4xl">{{ .value }}</span>

@@ -38,7 +38,8 @@
     {{/* Desktop navigation */}}
     <nav class="{{ if $inHeader }}hidden lg:order-last lg:mt-3 lg:block lg:w-full lg:border-t lg:border-ink-700/60 lg:py-1.5{{ else }}hidden lg:block{{ end }}" aria-label="{{ i18n "menu" }}">
       <ul class="flex items-center gap-0.5 xl:gap-2">
-        {{ range site.Menus.main }}
+        {{ $count := len site.Menus.main }}
+        {{ range $i, $item := site.Menus.main }}
           {{ $active := or ($page.IsMenuCurrent "main" .) ($page.HasMenuCurrent "main" .) }}
           <li class="group relative">
             <a href="{{ .URL }}"
@@ -51,7 +52,8 @@
             </a>
             {{ if $active }}<span class="absolute inset-x-2 bottom-0 h-0.5 bg-gradient-to-r from-cyan to-pink xl:inset-x-3"></span>{{ end }}
             {{ if .HasChildren }}
-              <div data-submenu class="invisible absolute left-0 top-full pt-2 opacity-0 transition group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100">
+              {{/* The last two open towards the left, so they never stick out of a narrow screen (~1024px). */}}
+              <div data-submenu class="invisible absolute {{ if ge $i (sub $count 2) }}right-0{{ else }}left-0{{ end }} top-full pt-2 opacity-0 transition group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100">
                 <ul class="w-80 rounded-xl border border-ink-700 bg-ink-900 p-2 shadow-2xl shadow-black/50">
                   {{ range .Children }}
                     <li>

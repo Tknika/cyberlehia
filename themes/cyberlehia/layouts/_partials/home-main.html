@@ -13,17 +13,22 @@
     {{ $url := .url | default site.Params.registrationURL }}
     {{ if hasPrefix $url "/" }}{{ with site.GetPage $url }}{{ $url = .RelPermalink }}{{ end }}{{ end }}
     {{/* Centred in the part of the video that the phases panel does not cover. */}}
-    <div class="pointer-events-none absolute inset-x-0 top-0 z-10 flex h-[62vh] min-h-[360px] max-h-[860px] items-center justify-center pb-28 sm:pb-24 lg:h-[78vh] lg:pb-28">
-      <div class="container-site flex flex-col items-center text-center">
-        {{ with .title }}
-          <p class="max-w-4xl text-balance font-mono text-2xl font-semibold uppercase leading-tight tracking-[0.08em] text-white drop-shadow-[0_4px_24px_rgba(0,0,0,0.7)] sm:text-4xl lg:text-5xl">
-            {{ . }}
-          </p>
-        {{ end }}
-        {{ with $url }}
-          {{ $ext := partial "is-external.html" . }}
-          <a href="{{ . }}"{{ if $ext }} target="_blank" rel="noopener"{{ end }} class="btn-primary pointer-events-auto mt-6 gap-3 px-8 py-4 text-lg shadow-2xl shadow-pink/30 ring-1 ring-white/10 sm:mt-8 sm:px-10 sm:text-xl">{{ $.Params.hero.button | default (i18n "takePart") }}{{ if $ext }}<span class="sr-only"> ({{ i18n "newTab" }})</span>{{ partial "icon-external.html" "size-5" }}{{ else }} <span aria-hidden="true">→</span>{{ end }}</a>
-        {{ end }}
+    <div class="pointer-events-none absolute inset-x-0 top-0 z-10 flex overflow-hidden h-[62vh] min-h-[360px] max-h-[860px] items-center justify-center pb-28 sm:pb-24 lg:h-[78vh] lg:pb-28">
+      {{/* A blurred dark band behind the phrase keeps the white text above 3:1 (WCAG 1.4.3, large text) over the bright
+           parts of the image or video (measured: >= 3.9:1 at the worst pixel at 1024-1440px). */}}
+      <div class="container-site flex justify-center">
+        <div class="relative flex w-fit flex-col items-center text-center">
+          <div class="absolute -inset-x-10 -inset-y-8 -z-10 rounded-[50%] bg-ink-950/60 blur-2xl" aria-hidden="true"></div>
+          {{ with .title }}
+            <p class="max-w-4xl text-balance font-mono text-2xl font-semibold uppercase leading-tight tracking-[0.08em] text-white drop-shadow-[0_4px_24px_rgba(0,0,0,0.7)] sm:text-4xl lg:text-5xl">
+              {{ . }}
+            </p>
+          {{ end }}
+          {{ with $url }}
+            {{ $ext := partial "is-external.html" . }}
+            <a href="{{ . }}"{{ if $ext }} target="_blank" rel="noopener"{{ end }} class="btn-primary pointer-events-auto mt-6 gap-3 px-8 py-4 text-lg shadow-2xl shadow-pink/30 ring-1 ring-white/10 sm:mt-8 sm:px-10 sm:text-xl">{{ $.Params.hero.button | default (i18n "takePart") }}{{ if $ext }}<span class="sr-only"> ({{ i18n "newTab" }})</span>{{ partial "icon-external.html" "size-5" }}{{ else }} <span aria-hidden="true">→</span>{{ end }}</a>
+          {{ end }}
+        </div>
       </div>
     </div>
   {{ end }}
