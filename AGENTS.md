@@ -27,6 +27,7 @@ Visual changes: check at ~1440px, ~1024px and ~390px wide.
 ## Hugo conventions used here
 
 - **Menus come from front matter** (`menus: main` / `footer`). The submenu parent is `identifier: ezagutu` (used in all languages).
+- **Footer logos** come from `params.organizers` in `hugo.toml`: Tknika, Cyberzaintza and FP Euskadi. The Basque Government logo is not in the footer (asked in December 2026); its entry stays with `footer = false` because the draft homes read it.
 - **Current edition:** `partial "current-edition.html"` returns the page with `current_edition: true`. Exactly one per language.
 - **Section listing:** `section.html` renders the `_index.md` body, then cards of the child pages ordered by `weight` (`sort: desc` reverses the order, as used for previous editions).
 - Goldmark `unsafe = true` is enabled, so raw HTML in Markdown and front matter strings (`| markdownify`) is allowed.

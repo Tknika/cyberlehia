@@ -11,7 +11,7 @@ disableKinds = ["taxonomy", "term"]
   description = "Euskadiko Lanbide Heziketako zibersegurtasun lehiaketa"
   email = "cyberlehia@tknika.eus"
 
-  # Logos shown in the footer, in this order. Without `logo`, the name is shown as text. `url_param` takes the link
+  # Logos shown in the footer, in this order (`footer = false` leaves one out). Without `logo`, the name is shown as text. `url_param` takes the link
   # from that language param instead of `url`, so it can change with the page language.
   [[params.organizers]]
     name = "Tknika"
@@ -26,6 +26,8 @@ disableKinds = ["taxonomy", "term"]
     name = "Eusko Jaurlaritza · Gobierno Vasco — Hezkuntza Saila"
     logo = "images/logo-eusko-jaurlaritza.png"
     url = "https://www.euskadi.eus/"
+    # Not in the footer (asked in December 2026); kept for the draft homes' header_logo / hero_partners.
+    footer = false
   [[params.organizers]]
     name = "FP Euskadi"
     logo = "images/logo-fp-euskadi.png"
