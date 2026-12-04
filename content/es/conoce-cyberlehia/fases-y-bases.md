@@ -15,13 +15,9 @@ menus:
 
 {{< timeline >}}
 
-{{< note type="warning" >}}
-Las bases que aparecen a continuación corresponden a la **edición 2026**. Las bases y fechas de la 4ª edición se publicarán próximamente.
-{{< /note >}}
-
 ## Organización
 
-CyberLehia es un concurso de ciberseguridad promovido por la {{< lanbide-heziketa >}}Viceconsejería de Formación Profesional{{< /lanbide-heziketa >}} de Euskadi y {{< cyberzaintza />}} (la Agencia Vasca de Ciberseguridad). Los objetivos principales son promover la cultura de la ciberseguridad en la Formación Profesional, dar a conocer el trabajo que se realiza en los centros de Formación Profesional y motivar al alumnado.
+CyberLehia es un concurso de ciberseguridad promovido por el {{< hezkuntza >}}Departamento de Educación{{< /hezkuntza >}} y el {{< segurtasuna >}}Departamento de Seguridad{{< /segurtasuna >}} de Euskadi. Los objetivos principales son promover la cultura de la ciberseguridad en la Formación Profesional, dar a conocer el trabajo que se realiza en los centros de Formación Profesional y motivar al alumnado.
 
 ## Condiciones de participación
 
@@ -85,7 +81,7 @@ Los retos serán de diverso nivel de dificultad y temática variada. La organiza
 
 Cualquier situación no prevista será resuelta por la organización siguiendo criterios objetivos y las reglas del concurso.
 
-## Ganador del torneo
+## Ganadores de la competición
 
 Los 5 equipos que lleguen a la final deberán participar en tres pruebas, todas obligatorias:
 
@@ -93,6 +89,10 @@ Los 5 equipos que lleguen a la final deberán participar en tres pruebas, todas 
 - **Dos ejercicios prácticos**: el día de la final, de forma presencial. Supondrán el 80% de la puntuación.
   - Ejercicio de Ataque/Defensa.
   - Ejercicio sorpresa: un ejercicio que conocerán el mismo día de la final.
+
+## Premios
+
+Todos los alumnos que lleguen a la final recibirán un premio. Además, se sorteará un premio entre los estudiantes que acudan a ver la final. ¡No te lo pierdas!
 
 ## Formación de equipos
 
