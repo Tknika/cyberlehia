@@ -1,0 +1,5 @@
+{{- /* Link to the Basque Government's Department of Security (Segurtasun Saila), opening in a new tab. The URL is
+       `segurtasunaURL` in each language's params in hugo.toml.
+       Usage: {{< segurtasuna >}}Segurtasun Sailak{{< /segurtasuna >}} */ -}}
+<a href="{{ site.Params.segurtasunaURL }}" target="_blank" rel="noopener">{{ .Inner | strings.TrimSpace }}<span class="sr-only"> ({{ i18n "newTab" }})</span></a>
+{{- /**/ -}}

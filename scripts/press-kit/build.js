@@ -59,7 +59,7 @@ const t = {
     subtitle: "Euskadiko Lanbide Heziketako zibersegurtasun lehiaketa",
     web: "cyberlehia.fpeuskadi.eus",
     whatTitle: "Zer da CyberLehia?",
-    what: "CyberLehia Euskadiko <a href=\"https://www.euskadi.eus/eusko-jaurlaritza/hezkuntza-lh/\" style=\"color:inherit\">Lanbide Heziketako Sailburuordetzak</a> eta <a href=\"https://ciberseguridad.euskadi.eus/hasiera/\" style=\"color:inherit\">Cyberzaintzak</a>, Zibersegurtasunaren Euskal Agentziak, sustatutako zibersegurtasun lehiaketa bat da: <strong>CTF</strong> (<em>Capture The Flag</em>) txapelketa bat eta, aldi berean, Lanbide Heziketako ikasleen topaketa.",
+    what: "CyberLehia Euskadiko <a href=\"https://www.euskadi.eus/eusko-jaurlaritza/hezkuntza-saila/\"  style=\"color:inherit\">Hezkuntza Sailak</a> eta <a href=\"https://www.euskadi.eus/eusko-jaurlaritza/segurtasun-saila/hasiera/\"  style=\"color:inherit\">Segurtasun Sailak</a> sustatutako zibersegurtasun lehiaketa bat da eta, aldi berean, Lanbide Heziketako ikasleen topaketa.",
     goalsTitle: "Helburuak",
     goals: ["Lanbide Heziketan zibersegurtasunaren kultura sustatzea.", "Ikastetxeetan egiten den lanaren berri ematea.", "Ikasleen motibazioa sustatzea."],
     companiesTitle: "Finalean, enpresekin harremanetan",
