@@ -28,9 +28,16 @@
 <header class="sticky top-0 z-40 border-b border-ink-700 bg-ink-850/85 shadow-lg shadow-black/40 backdrop-blur-md">
   <div class="pointer-events-none absolute inset-x-0 -bottom-px h-px bg-gradient-to-r from-transparent via-cyan/60 to-transparent" aria-hidden="true"></div>
   <div class="{{ if $inHeader }}container-site flex h-20 flex-wrap items-center justify-between gap-x-6 lg:h-auto lg:pt-4{{ else }}container-site flex h-20 items-center justify-between gap-6 lg:h-24{{ end }}">
-    <a href="{{ site.Home.RelPermalink }}" class="flex shrink-0 items-center" aria-label="{{ site.Title }} · {{ i18n "home" }}">
-      <img src="{{ "images/logo-cyberlehia.png" | relURL }}" alt="{{ site.Title }}" width="283" height="128" class="h-11 w-auto lg:h-14">
-    </a>
+    {{/* CyberLehia logo with the generic Basque Government logo under it (asked in December 2026).
+         The draft homes with `header_logo` show the Basque Government logo elsewhere, so not here. */}}
+    <div class="flex shrink-0 flex-col items-stretch gap-1.5">
+      <a href="{{ site.Home.RelPermalink }}" class="flex items-center" aria-label="{{ site.Title }} · {{ i18n "home" }}">
+        <img src="{{ "images/logo-cyberlehia.png" | relURL }}" alt="{{ site.Title }}" width="283" height="128" class="h-11 w-auto lg:h-14">
+      </a>
+      {{ if not $gv }}
+        <img src="{{ "images/logo-gobierno-vasco-white.png" | relURL }}" alt="Eusko Jaurlaritza · Gobierno Vasco" width="1282" height="160" class="h-auto w-0 min-w-full">
+      {{ end }}
+    </div>
     {{ if $inHeader }}{{ with $gv }}
       <a href="{{ $gvURL }}" rel="noopener" class="ml-auto hidden opacity-90 transition hover:opacity-100 lg:block"><img src="{{ .white | default .logo | relURL }}" alt="{{ $gvOrg.name }}" class="h-12 w-auto xl:h-14"></a>
     {{ end }}{{ end }}
