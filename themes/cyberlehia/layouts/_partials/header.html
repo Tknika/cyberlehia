@@ -30,15 +30,20 @@
   {{/* Draft home5 (`logo_below: true`): the Basque Government logo under the CyberLehia logo; the header grows to fit them. */}}
   {{ $below := and $page.Params.logo_below (not $gv) }}
   <div class="{{ if $inHeader }}container-site flex h-20 flex-wrap items-center justify-between gap-x-6 lg:h-auto lg:pt-4{{ else if $below }}container-site flex items-center justify-between gap-6 py-2.5 lg:py-3{{ else }}container-site flex h-20 items-center justify-between gap-6 lg:h-24{{ end }}">
-    {{/* CyberLehia logo with the generic Basque Government logo (stacked version) next to it, at the same height (asked in December 2026).
-         The sizes are as large as the Spanish menu allows at 1024px and 1280px.
+    {{/* CyberLehia logo with the generic Basque Government logo (horizontal version) under it, as wide as possible (asked in December 2026:
+         the stacked version next to it was too small). Its width is as large as the Spanish menu allows at 1024px and 1280px.
+         Draft home5 (`logo_below`) keeps the stacked version under the CyberLehia logo.
          The draft homes with `header_logo` show the Basque Government logo elsewhere, so not here. */}}
-    <div class="{{ if $below }}flex shrink-0 flex-col items-center gap-1.5 lg:gap-2{{ else }}flex shrink-0 items-center gap-2 min-[400px]:gap-3 lg:gap-2.5 xl:gap-3.5 2xl:gap-4{{ end }}">
+    <div class="{{ if $below }}flex shrink-0 flex-col items-center gap-1.5 lg:gap-2{{ else }}flex shrink-0 flex-col items-start gap-1.5{{ end }}">
       <a href="{{ site.Home.RelPermalink }}" class="flex items-center" aria-label="{{ site.Title }} · {{ i18n "home" }}">
-        <img src="{{ "images/logo-cyberlehia.png" | relURL }}" alt="{{ site.Title }}" width="283" height="128" class="{{ if $gv }}h-11 lg:h-14{{ else if $below }}h-9 lg:h-12 xl:h-14{{ else }}h-7 min-[360px]:h-8 min-[400px]:h-10 lg:h-9 xl:h-11 2xl:h-12{{ end }} w-auto">
+        <img src="{{ "images/logo-cyberlehia.png" | relURL }}" alt="{{ site.Title }}" width="283" height="128" class="{{ if $gv }}h-11 lg:h-14{{ else if $below }}h-9 lg:h-12 xl:h-14{{ else }}h-9 min-[400px]:h-10 lg:h-11 xl:h-12{{ end }} w-auto">
       </a>
       {{ if not $gv }}
-        <img src="{{ "images/logo-gobierno-vasco-vertical-white.png" | relURL }}" alt="Eusko Jaurlaritza · Gobierno Vasco" width="425" height="321" class="{{ if $below }}h-9 w-auto lg:h-11 xl:h-12{{ else }}h-7 w-auto min-[360px]:h-8 min-[400px]:h-10 lg:h-9 xl:h-11 2xl:h-12{{ end }}">
+        {{ if $below }}
+        <img src="{{ "images/logo-gobierno-vasco-vertical-white.png" | relURL }}" alt="Eusko Jaurlaritza · Gobierno Vasco" width="425" height="321" class="h-9 w-auto lg:h-11 xl:h-12">
+        {{ else }}
+        <img src="{{ "images/logo-gobierno-vasco-white.png" | relURL }}" alt="Eusko Jaurlaritza · Gobierno Vasco" width="640" height="76" class="h-auto w-25 min-[360px]:w-34 min-[400px]:w-44 lg:w-34 xl:w-42 2xl:w-48">
+        {{ end }}
       {{ end }}
     </div>
     {{ if $inHeader }}{{ with $gv }}
