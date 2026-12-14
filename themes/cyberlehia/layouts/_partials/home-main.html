@@ -1,6 +1,4 @@
-{{- /* Home page body. Context: the home page. Used by home.html and by the home-variant.html drafts
-       (home2, home3), which pass site.Home and add `hero_partners` (logos over the video) in their own
-       front matter, read here through `page` (the page being rendered). */ -}}
+{{- /* Home page body. Context: the home page (called by home.html). */ -}}
 {{ $edition := partial "current-edition.html" . }}
 
 {{/* ---------- Background video + phases ---------- */}}
@@ -39,8 +37,6 @@
            Nothing video-related is downloaded from the HTML: main.js attaches the source after the page has
            loaded, and only without reduced motion, Save-Data or a slow connection (see bgVideo in main.js). */}}
       {{ with .poster }}<img src="{{ . | relURL }}" alt="" fetchpriority="high" class="absolute inset-0 size-full object-cover">{{ end }}
-      {{/* Drafts can keep the still image only, with `hide_video: true`. */}}
-      {{ if not page.Params.hide_video }}
       {{ with .src }}
         {{/* Self-hosted loop (preferred): small, no third-party requests or player UI. */}}
         <video class="absolute inset-0 size-full object-cover opacity-0 transition-opacity duration-1000" data-bg-video="file"
@@ -52,14 +48,13 @@
         {{/* Fallback: YouTube background player, created by main.js on wide screens only. youtube-nocookie avoids tracking cookies. */}}
         <div data-bg-video="youtube" data-youtube-id="{{ . }}" data-title="{{ $.Params.video.title | default site.Title }}"></div>
       {{ end }}
-      {{ end }}
       {{/* Tint + fade into the page background */}}
       <div class="absolute inset-0 bg-ink-950/25"></div>
       <div class="absolute inset-x-0 bottom-0 h-2/3 bg-gradient-to-t from-ink-950 via-ink-950/60 to-transparent"></div>
       <div class="absolute inset-x-0 top-0 h-16 bg-gradient-to-b from-ink-950/50 to-transparent"></div>
     </div>
     {{/* Pause/play for the moving background (WCAG 2.2.2). Hidden until main.js has the video playing. */}}
-    {{ if and (not page.Params.hide_video) (or .src .youtube) }}
+    {{ if or .src .youtube }}
       <button type="button" data-bg-video-toggle hidden
               data-label-pause="{{ i18n "pauseVideo" }}" data-label-play="{{ i18n "playBgVideo" }}"
               class="absolute right-4 top-4 z-20 grid size-10 place-items-center rounded-full border border-ink-600 bg-ink-950/70 text-ink-100 backdrop-blur transition hover:border-cyan hover:text-cyan sm:right-6 lg:right-8">
@@ -71,10 +66,10 @@
   {{ end }}
 
   {{/* Call to action over the video, for the moments when there is something to announce (registration
-       open, final, results…). Optional: remove or comment out `cta` in the home's front matter to hide it (drafts can hide it with `hide_cta: true`).
+       open, final, results…). Optional: remove or comment out `cta` in the home's front matter to hide it.
        Fields: eyebrow, title, text, button + url (content path like /kontaktua, or a full URL; without url,
        the button goes to site.Params.registrationURL), and an optional secondary link: link + link_url. */}}
-  {{ with and (not page.Params.hide_cta) .Params.cta }}
+  {{ with .Params.cta }}
     {{ $url := .url | default site.Params.registrationURL }}
     {{ if hasPrefix $url "/" }}{{ with site.GetPage $url }}{{ $url = .RelPermalink }}{{ end }}{{ end }}
     {{ $link := "" }}{{ with .link_url }}{{ $link = . }}{{ if hasPrefix . "/" }}{{ with site.GetPage . }}{{ $link = .RelPermalink }}{{ end }}{{ end }}{{ end }}
@@ -104,31 +99,13 @@
     </div>
   {{ end }}
 
-  {{/* Phases: the shared progress track (_partials/timeline.html), overlapping the bottom of the video.
-       Drafts with `hero_partners` (home2, home3) show the promoters' logos just above it as a white watermark,
-       on the dark end of the video's gradient. Each item: `logo` (as in site.Params.organizers, which gives
-       the name and link), `white` (monochrome white version shown instead) and `class` (heights). */}}
-  {{ $partners := page.Params.hero_partners }}
+  {{/* Phases: the shared progress track (_partials/timeline.html), overlapping the bottom of the video. */}}
   {{ with $edition }}
     {{ with .Params.phases }}
-      <div class="container-site relative z-10 {{ if $partners }}-mt-44 lg:-mt-48{{ else }}-mt-28 sm:-mt-24{{ end }}">
-        {{ with $partners }}
-          <div class="mb-5 flex {{ if eq page.Params.partners_align "center" }}justify-center{{ else }}justify-end{{ end }} lg:mb-6">
-            <ul class="flex items-center gap-5 sm:gap-7">
-              {{ range $i, $p := . }}
-                {{ $org := index (where site.Params.organizers "logo" $p.logo) 0 }}
-                <li class="{{ if $i }}border-l border-white/15 pl-5 sm:pl-7{{ end }}">
-                  <a href="{{ $org.url }}" rel="noopener" class="block opacity-60 transition duration-300 hover:opacity-100">
-                    <img src="{{ $p.white | default $p.logo | relURL }}" alt="{{ $org.name }}" class="{{ $p.class | default "h-12" }} w-auto">
-                  </a>
-                </li>
-              {{ end }}
-            </ul>
-          </div>
-        {{ end }}
-        {{/* Drafts can add a button under the active phase: `timeline_button: {label, url}` (without url: registrationURL). */}}
+      <div class="container-site relative z-10 -mt-28 sm:-mt-24">
+        {{/* Optional button under the active phase: `timeline_button: {label, url}` in the home's front matter (without url: registrationURL). */}}
         {{ $action := dict }}
-        {{ with page.Params.timeline_button }}{{ $action = dict "label" (.label | default (i18n "register")) "url" (.url | default site.Params.registrationURL) }}{{ end }}
+        {{ with $.Params.timeline_button }}{{ $action = dict "label" (.label | default (i18n "register")) "url" (.url | default site.Params.registrationURL) }}{{ end }}
         {{ partial "timeline.html" (dict "phases" . "eyebrow" ($edition.Params.eyebrow | default $edition.Title) "class" "shadow-2xl shadow-black/60 backdrop-blur-md" "action" $action) }}
       </div>
     {{ end }}
