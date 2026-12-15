@@ -65,7 +65,7 @@ Idatzi helbide honetara: [cyberlehia@tknika.eus](mailto:cyberlehia@tknika.eus).
 - irisgarritasun-betekizunak betetzen ez dituen edukiaren informazioa formatu irisgarrian eskatzea (adibidez, PDF egitarau baten testua);
 - kexa bat aurkeztea, irisgarritasun-betekizunak betetzen ez direlako.
 
-Eskaera horiek [cyberlehia@tknika.eus](mailto:cyberlehia@tknika.eus) helbidera bidal ditzakezu, edo Eusko Jaurlaritzaren [webguneen eta appen irisgarritasunaren arloko kexen eta erreklamazioen prozeduraren](https://www.euskadi.eus/kexak-eta-erreklamazioak-webguneen-eta-apps-en-irisgarritasunaren-arloan/web01-tramite/eu/) bidez. Erantzuna gehienez **20 egun balioduneko** epean emango da.
+Eskaera horiek [cyberlehia@tknika.eus](mailto:cyberlehia@tknika.eus) helbidera bidal ditzakezu, edo Eusko Jaurlaritzaren [webguneen eta appen irisgarritasunaren arloko kexen eta erreklamazioen prozeduraren](https://www.euskadi.eus/kexak-eta-erreklamazioak-webguneen-eta-apps-en-erabilerraztasunaren-arloan/web01-tramite/eu/) bidez. Erantzuna gehienez **20 egun balioduneko** epean emango da.
 
 ## Erreklamazio prozedura
 
@@ -76,7 +76,7 @@ Eskaera horiek [cyberlehia@tknika.eus](mailto:cyberlehia@tknika.eus) helbidera b
 - erantzunak 12.5 artikuluko betekizunak betetzen ez baditu;
 - 20 egun balioduneko epea igaro bada erantzunik jaso gabe.
 
-Erreklamazioa Eusko Jaurlaritzaren [webguneen eta appen irisgarritasunaren arloko kexen eta erreklamazioen prozeduraren](https://www.euskadi.eus/kexak-eta-erreklamazioak-webguneen-eta-apps-en-irisgarritasunaren-arloan/web01-tramite/eu/) bidez aurkez daiteke. Herritarrak Hartzeko eta Administrazioa Berritzeko eta Hobetzeko Zuzendaritzak jaso eta tratatuko ditu erreklamazioak.
+Erreklamazioa Eusko Jaurlaritzaren [webguneen eta appen irisgarritasunaren arloko kexen eta erreklamazioen prozeduraren](https://www.euskadi.eus/kexak-eta-erreklamazioak-webguneen-eta-apps-en-erabilerraztasunaren-arloan/web01-tramite/eu/) bidez aurkez daiteke. Herritarrak Hartzeko eta Administrazioa Berritzeko eta Hobetzeko Zuzendaritzak jaso eta tratatuko ditu erreklamazioak.
 
 ## Aukerako edukia
 

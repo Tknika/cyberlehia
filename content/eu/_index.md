@@ -1,6 +1,6 @@
 ---
 title: CyberLehia
-description: XXX-an final handia Bilboko Alhondigan!
+description: Euskadiko Lanbide Heziketako ikasleen zibersegurtasun txapelketa (CTF) eta topaketa.
 # Button under the active phase of the timeline (without url: registrationURL in hugo.toml). Remove it when there is nothing to do.
 timeline_button:
   label: Parte hartu

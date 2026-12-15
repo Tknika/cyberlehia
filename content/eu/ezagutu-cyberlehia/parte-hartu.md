@@ -29,7 +29,7 @@ Izen-ematea online egiten da, lehiaketa hasi aurretik. Gehienez **1000 partaide*
 {{< register >}}
 
 {{< note >}}
-4\. edizioko izen-emate datak laster argitaratuko dira. Bitartean, idatzi [cyberlehia@tknika.eus](mailto:cyberlehia@tknika.eus) helbidera edozein zalantzarekin.
+4\. edizioko izen-ematea 2026ko abenduaren 1etik 2027ko urtarrilaren 13ra egongo da zabalik. Zalantzarik baduzu, idatzi [cyberlehia@tknika.eus](mailto:cyberlehia@tknika.eus) helbidera.
 {{< /note >}}
 
 ## Zer behar duzu?

@@ -29,7 +29,7 @@ La inscripción se realiza online, antes del inicio de la competición. Se admit
 {{< register >}}
 
 {{< note >}}
-Las fechas de inscripción de la 4ª edición se publicarán próximamente. Mientras tanto, escribe a [cyberlehia@tknika.eus](mailto:cyberlehia@tknika.eus) con cualquier duda.
+La inscripción de la 4ª edición estará abierta del 1 de diciembre de 2026 al 13 de enero de 2027. Si tienes dudas, escribe a [cyberlehia@tknika.eus](mailto:cyberlehia@tknika.eus).
 {{< /note >}}
 
 ## ¿Qué necesitas?

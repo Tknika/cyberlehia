@@ -40,7 +40,7 @@ disableKinds = ["taxonomy", "term"]
       segurtasunaURL = "https://www.euskadi.eus/eusko-jaurlaritza/segurtasun-saila/hasiera/"
       description = "Euskadiko Lanbide Heziketako zibersegurtasun lehiaketa"
       # Registration form ("Parte hartu" button). Leave empty to hide the button.
-      registrationURL = "https://galdetegiak.tknika.eus/index.php/693791?newtest=Y"
+      registrationURL = "https://galdetegiak.tknika.eus/index.php/693791?lang=eu&newtest=Y"
   [languages.es]
     label = "Español"
     weight = 2
