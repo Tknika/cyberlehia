@@ -50,4 +50,4 @@ press:
   section: /sala-de-prensa
 ---
 
-CyberLehia es un concurso de ciberseguridad promovido por la {{< lanbide-heziketa >}}Viceconsejería de Formación Profesional{{< /lanbide-heziketa >}} de Euskadi y {{< cyberzaintza />}}, la Agencia Vasca de Ciberseguridad. Fomentar la cultura de la ciberseguridad en la Formación Profesional, dar a conocer el trabajo que se realiza en los centros y motivar al alumnado son sus principales objetivos.
+CyberLehia es un concurso de ciberseguridad promovido por el {{< hezkuntza >}}Departamento de Educación{{< /hezkuntza >}} y el {{< segurtasuna >}}Departamento de Seguridad{{< /segurtasuna >}} de Euskadi. Los objetivos principales son promover la cultura de la ciberseguridad en la Formación Profesional, dar a conocer el trabajo que se realiza en los centros de Formación Profesional y motivar al alumnado.

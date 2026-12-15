@@ -15,13 +15,9 @@ menus:
 
 {{< timeline >}}
 
-{{< note type="warning" >}}
-Behean dauden oinarriak **2026ko edizioarenak** dira. 4. edizioko oinarriak eta data zehatzak laster argitaratuko dira.
-{{< /note >}}
-
 ## Antolaketa
 
-CyberLehia Euskadiko {{< lanbide-heziketa >}}Lanbide Heziketako Sailburuordetzak{{< /lanbide-heziketa >}} eta {{< cyberzaintza >}}Cyberzaintzak{{< /cyberzaintza >}} (Zibersegurtasunaren Euskal Agentziak) sustatutako zibersegurtasun lehiaketa bat da. Lanbide Heziketan zibersegurtasunaren kultura sustatzea, ikastetxeetan egiten den lanaren berri ematea eta ikasleen motibazioa sustatzea dira helburu nagusiak.
+CyberLehia Euskadiko {{< hezkuntza >}}Hezkuntza Sailak{{< /hezkuntza >}} eta {{< segurtasuna >}}Segurtasun Sailak{{< /segurtasuna >}} sustatutako zibersegurtasun lehiaketa bat da. Lanbide Heziketan zibersegurtasunaren kultura sustatzea, ikastetxeetan egiten den lanaren berri ematea eta ikasleen motibazioa sustatzea dira helburu nagusiak.
 
 ## Parte-hartze baldintzak
 
@@ -93,6 +89,10 @@ Finalera iristen diren 5 taldeek hiru frogatan hartu beharko dute parte, denak d
 - **Bi ariketa praktiko**: finaleko ekitaldiaren egunean, modu presentzialean. Puntuazioaren %80 balioko dute.
   - Eraso/Defentsa ariketa.
   - Ariketa ezezaguna: finaleko egunean bertan ezagutuko duten ariketa.
+
+## Sariak
+
+Finalera iristen diren ikasle guztiek saria izango dute. Gainera, finala ikustera datozen ikasleen artean ere sari bat zozketatuko da. Animatu!
 
 ## Taldeen osaketa
 

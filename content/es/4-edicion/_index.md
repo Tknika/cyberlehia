@@ -13,7 +13,7 @@ phases:
   - title: Inscripción
     dates: A partir del 1 de diciembre
     status: active
-    description: AÑADIR ENLACE
+    register: true # button to registrationURL (hugo.toml)
   - title: Primera fase clasificatoria
     dates: Del 14 al 18 de enero
     description: Se clasificarán los 33 mejores equipos (máximo 100 participantes)
@@ -45,7 +45,7 @@ results:
 Estamos preparando la **cuarta edición** de CyberLehia. A medida que avance la competición, publicaremos en esta página las fechas, los resultados y la información de la gran final.
 
 {{< note >}}
-Cuando se abra la inscripción, encontrarás el enlace aquí y en la página de inicio. Si tienes dudas, escribe a [cyberlehia@tknika.eus](mailto:cyberlehia@tknika.eus).
+Si tienes dudas, escribe a [cyberlehia@tknika.eus](mailto:cyberlehia@tknika.eus).
 {{< /note >}}
 
 ## Gran final

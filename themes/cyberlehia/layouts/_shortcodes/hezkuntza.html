@@ -1,0 +1,5 @@
+{{- /* Link to the Basque Government's Department of Education (Hezkuntza Saila), opening in a new tab. The URL is
+       `hezkuntzaURL` in each language's params in hugo.toml.
+       Usage: {{< hezkuntza >}}Hezkuntza Sailak{{< /hezkuntza >}} */ -}}
+<a href="{{ site.Params.hezkuntzaURL }}" target="_blank" rel="noopener">{{ .Inner | strings.TrimSpace }}<span class="sr-only"> ({{ i18n "newTab" }})</span></a>
+{{- /**/ -}}

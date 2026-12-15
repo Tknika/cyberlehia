@@ -14,7 +14,7 @@ phases:
   - title: Izen-ematea
     dates: Abenduaren 1etik aurrera
     status: active
-    description: ESTEKA GEHITU
+    register: true # button to registrationURL (hugo.toml)
   - title: Lehen sailkatze fasea
     dates: Urtarrilaren 14tik 18ra
     description: 33 talde onenak sailkatuko dira (gehienez 100 parte-hartzaile)
@@ -46,7 +46,7 @@ results:
 CyberLehiaren **laugarren edizioa** prestatzen ari gara. Lehiaketak aurrera egin ahala, orri honetan argitaratuko ditugu datak, emaitzak eta final handiari buruzko informazioa.
 
 {{< note >}}
-Izen-ematea irekitzen denean, hemen eta hasierako orrian aurkituko duzu esteka. Zalantzarik baduzu, idatzi [cyberlehia@tknika.eus](mailto:cyberlehia@tknika.eus) helbidera.
+Zalantzarik baduzu, idatzi [cyberlehia@tknika.eus](mailto:cyberlehia@tknika.eus) helbidera.
 {{< /note >}}
 
 ## Final handia

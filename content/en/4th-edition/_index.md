@@ -14,7 +14,7 @@ phases:
   - title: Registration
     dates: From 1 December
     status: active
-    description: ADD LINK
+    register: true # button to registrationURL (hugo.toml)
   - title: First qualifying phase
     dates: 14 to 18 January
     description: The best 33 teams qualify (up to 100 participants)
@@ -46,7 +46,7 @@ results:
 We are preparing the **fourth edition** of CyberLehia. As the competition goes on, we'll publish the dates, the results and the information about the grand final on this page.
 
 {{< note >}}
-When registration opens, you'll find the link here and on the home page. If you have any questions, write to [cyberlehia@tknika.eus](mailto:cyberlehia@tknika.eus).
+If you have any questions, write to [cyberlehia@tknika.eus](mailto:cyberlehia@tknika.eus).
 {{< /note >}}
 
 ## Grand final
