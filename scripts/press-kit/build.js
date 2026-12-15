@@ -28,10 +28,6 @@ const data = {
   families: { ict: 293, elec: 23, other: 30 }, // Informatics & communications / Electricity & electronics / other
   cyberCourse: 104, // students of the cybersecurity specialisation course
   returning: 42,
-  women: 32,
-  // Women in an earlier edition, to show how much their presence grew. Fill in from the organisers' data;
-  // while women is null the dossier shows a dashed "%XX" placeholder to fill in before publishing (never guess it).
-  womenPrev: { year: 2025, women: null, participants: null },
   teamsOfThree: 81,
   topCentres: [
     ["IES Xabier Zubiri-Manteo BHI", "Gipuzkoa", 41],
@@ -42,10 +38,6 @@ const data = {
   ],
 };
 const pct = (n) => Math.round((n / data.participants) * 100);
-const wp = data.womenPrev;
-const womenGrowth = wp.women && wp.participants
-  ? { year: wp.year, prevShare: Math.round((wp.women / wp.participants) * 100), share: pct(data.women), rel: Math.round(((data.women / data.participants) / (wp.women / wp.participants) - 1) * 100) }
-  : null;
 
 // ---------- Texts ----------
 const t = {
@@ -54,7 +46,7 @@ const t = {
     lang: "eu",
     docTitle: "CyberLehia · Prentsa-txostena",
     docType: "Prentsa-txostena",
-    date: "2026ko azaroa",
+    date: "2026ko abendua",
     dateLabel: "Data",
     subtitle: "Euskadiko Lanbide Heziketako zibersegurtasun lehiaketa",
     web: "cyberlehia.fpeuskadi.eus",
@@ -85,9 +77,6 @@ const t = {
       `<strong>%${pct(data.cyberCourse)}</strong> zibersegurtasuneko espezializazio-ikastaroko ikasleak dira (${data.cyberCourse}).`,
       `<strong>%${pct(data.returning)}</strong>-k aurreko edizio batean ere parte hartu zuen (${data.returning}).`,
       `<strong>${data.teamsOfThree}</strong> talde 3 kidekoak izan ziren.`,
-      womenGrowth
-        ? `Emakumeen presentzia <strong>%${womenGrowth.rel}</strong> handitu da ${womenGrowth.year}ko ediziotik (%${womenGrowth.prevShare} → %${womenGrowth.share}).`
-        : `<span class="todo">Emakumeen presentzia <strong>%XX</strong> handitu da ${data.womenPrev.year}eko ediziotik.</span>`,
     ],
     topTitle: "Parte-hartzaile gehien izan zituzten ikastetxeak",
     phasesTitle: "2027ko egutegia (4. edizioa)",
@@ -119,7 +108,7 @@ const t = {
     lang: "es",
     docTitle: "CyberLehia · Dossier de prensa",
     docType: "Dossier de prensa",
-    date: "Noviembre de 2026",
+    date: "Diciembre de 2026",
     dateLabel: "Fecha",
     subtitle: "Competición de ciberseguridad de la Formación Profesional de Euskadi",
     web: "cyberlehia.fpeuskadi.eus/es/",
@@ -150,9 +139,6 @@ const t = {
       `El <strong>${pct(data.cyberCourse)}%</strong> cursa el curso de especialización en ciberseguridad (${data.cyberCourse}).`,
       `El <strong>${pct(data.returning)}%</strong> ya había participado en una edición anterior (${data.returning}).`,
       `<strong>${data.teamsOfThree}</strong> equipos tuvieron 3 integrantes.`,
-      womenGrowth
-        ? `La presencia de mujeres ha aumentado un <strong>${womenGrowth.rel}%</strong> respecto a ${womenGrowth.year} (del ${womenGrowth.prevShare}% al ${womenGrowth.share}%).`
-        : `<span class="todo">La presencia de mujeres ha aumentado un <strong>XX%</strong> respecto a ${data.womenPrev.year}.</span>`,
     ],
     topTitle: "Centros con más participantes",
     phasesTitle: "Calendario 2027 (4ª edición)",
@@ -184,7 +170,7 @@ const t = {
     lang: "en",
     docTitle: "CyberLehia · Press kit",
     docType: "Press kit",
-    date: "November 2026",
+    date: "December 2026",
     dateLabel: "Date",
     subtitle: "Cybersecurity competition for Vocational Training students in the Basque Country",
     web: "cyberlehia.fpeuskadi.eus/en/",
@@ -215,9 +201,6 @@ const t = {
       `<strong>${pct(data.cyberCourse)}%</strong> are on the cybersecurity specialisation course (${data.cyberCourse}).`,
       `<strong>${pct(data.returning)}%</strong> had already taken part in an earlier edition (${data.returning}).`,
       `<strong>${data.teamsOfThree}</strong> teams had 3 members.`,
-      womenGrowth
-        ? `The presence of women grew by <strong>${womenGrowth.rel}%</strong> compared with ${womenGrowth.year} (from ${womenGrowth.prevShare}% to ${womenGrowth.share}%).`
-        : `<span class="todo">The presence of women grew by <strong>XX%</strong> compared with ${data.womenPrev.year}.</span>`,
     ],
     topTitle: "Schools with the most participants",
     phasesTitle: "2027 calendar (4th edition)",
@@ -281,7 +264,6 @@ const html = (x) => `<!doctype html>
   .foot .org { display: flex; align-items: center; gap: 7mm; }
   .foot .org img { height: 7.5mm; width: auto; object-fit: contain; }
   .foot .org img.wide { height: 6.5mm; }
-  .todo { outline: 0.4mm dashed var(--pink); outline-offset: 1mm; background: #fde8f1; }
   /* Cover */
   .cover { background: #f6f7fc; color: var(--ink); padding: 0; }
   /* The CyberLehia logo is white: it sits on a navy band at the top; the rest of the cover is light */
@@ -320,7 +302,7 @@ const html = (x) => `<!doctype html>
   .bar-value { font-family: "JetBrains Mono", monospace; font-weight: 600; text-align: right; }
   .note { font-size: 8.5pt; color: var(--muted); }
   .chart { margin-bottom: 7mm; }
-  .hl { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm; margin: 2mm 0 7mm; }
+  .hl { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3mm; margin: 2mm 0 7mm; }
   .hl div { background: #f3f4fb; border-radius: 2mm; padding: 3mm 4mm; font-size: 9.5pt; }
   .hl strong { color: var(--pink); font-family: "Space Grotesk", sans-serif; font-size: 12pt; }
   table { width: 100%; border-collapse: collapse; font-size: 9pt; }
