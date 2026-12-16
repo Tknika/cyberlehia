@@ -60,7 +60,7 @@ Visual changes: check at ~1440px, ~1024px and ~390px wide.
 ## Git & CI
 
 - Work on a branch and open a PR; the workflow builds PRs (without deploying) so you can see build errors.
-- **Domain** (December 2026): the site is meant to be served at `https://cyberlehia.fpeuskadi.eus/` from GitHub Pages. The workflow builds with the base URL GitHub Pages gives (`configure-pages`), so once the custom domain is set in the repository's Pages settings, every deploy uses it; re-run the workflow after setting it. No `CNAME` file is needed with Actions deployments. DNS (`fpeuskadi.eus` is on Cloudflare): `cyberlehia` CNAME to `tknika.github.io`, "DNS only" (not proxied) so GitHub can issue the HTTPS certificate. Setting the custom domain needs repository admin rights.
+- **Domain** (live since 16 December 2026): the site is served at `https://cyberlehia.fpeuskadi.eus/` from GitHub Pages (custom domain set in the repository's Pages settings, HTTPS enforced; `tknika.github.io/cyberlehia/` redirects to it). The workflow builds with the base URL GitHub Pages gives (`configure-pages`), so if the domain or the HTTPS setting changes, re-run the workflow (a deploy made before HTTPS was enforced wrote `http://` canonical and redirect URLs). No `CNAME` file is needed with Actions deployments. DNS (`fpeuskadi.eus` is on Cloudflare): `cyberlehia` CNAME to `tknika.github.io`, "DNS only" (not proxied) so GitHub can renew the HTTPS certificate.
 - **Old WordPress URLs** found in the Wayback Machine redirect to their new pages through `aliases` in the front matter (December 2026); keep them when moving or renaming pages.
 
 ## Open items (as of 2026-12)
