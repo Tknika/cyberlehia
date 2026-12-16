@@ -7,6 +7,9 @@ description: Jarri harremanetan CyberLehiaren antolakuntzarekin.
 menus:
   main:
     weight: 50
+# Old WordPress URLs (redirects, December 2026)
+aliases:
+  - /harremanetarako/
 ---
 
 Txapelketari buruzko komunikazio guztia posta elektronikoz egiten da. Edozein zalantza, iradokizun edo eskaerarako, idatzi helbide honetara:

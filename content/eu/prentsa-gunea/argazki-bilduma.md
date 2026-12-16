@@ -9,6 +9,9 @@ menus:
   main:
     parent: press
     weight: 10
+# Old WordPress URLs (redirects, December 2026)
+aliases:
+  - /galeria/
 ---
 
 Argazkiak komunikabideetan erabil daitezke, iturria aipatuz (*CyberLehia · Tknika*).

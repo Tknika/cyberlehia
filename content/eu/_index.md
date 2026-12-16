@@ -48,6 +48,16 @@ benefits:
     button: Irakurri oinarriak
 press:
   section: /prentsa-gunea
+# Old WordPress URLs (redirects, December 2026)
+aliases:
+  - /hasiera-2-fasea/
+  - /hasiera-2025/
+  - /hasiera-2025-2-fasea/
+  - /hasiera-2025-2-fasea-2/
+  - /hasiera-2025-2-fasea-2-2/
+  - /hasiera-2025-3/
+  - /hasiera-3-fasea/
+  - /hasiera-proba/
 ---
 
 CyberLehia Euskadiko {{< hezkuntza >}}Hezkuntza Sailak{{< /hezkuntza >}} eta {{< segurtasuna >}}Segurtasun Sailak{{< /segurtasuna >}} sustatutako zibersegurtasun lehiaketa bat da. Lanbide Heziketan zibersegurtasunaren kultura sustatzea, ikastetxeetan egiten den lanaren berri ematea eta ikasleen motibazioa sustatzea dira helburu nagusiak.

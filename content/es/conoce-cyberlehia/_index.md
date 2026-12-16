@@ -8,6 +8,9 @@ menus:
   main:
     identifier: ezagutu
     weight: 10
+# Old WordPress URLs (redirects, December 2026)
+aliases:
+  - /sobre-nosotros/
 ---
 
 CyberLehia es un concurso de ciberseguridad promovido por el {{< hezkuntza >}}Departamento de Educación{{< /hezkuntza >}} y el {{< segurtasuna >}}Departamento de Seguridad{{< /segurtasuna >}} de Euskadi. Un campeonato y, al mismo tiempo, un encuentro del alumnado de Formación Profesional.

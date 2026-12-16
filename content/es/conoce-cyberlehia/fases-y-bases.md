@@ -11,6 +11,10 @@ menus:
   main:
     parent: ezagutu
     weight: 20
+# Old WordPress URLs (redirects, December 2026)
+aliases:
+  - /bases-de-la-competicion/
+  - /oinarriak-2025/
 ---
 
 {{< timeline >}}

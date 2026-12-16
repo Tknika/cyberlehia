@@ -48,6 +48,13 @@ benefits:
     button: Lee las bases
 press:
   section: /sala-de-prensa
+# Old WordPress URLs (redirects, December 2026)
+aliases:
+  - /hasiera-2-fasea/
+  - /hasiera-2025-2-fasea/
+  - /hasiera-2025-2-fasea-2/
+  - /hasiera-2025-3-fase/
+  - /2033-2/
 ---
 
 CyberLehia es un concurso de ciberseguridad promovido por el {{< hezkuntza >}}Departamento de Educación{{< /hezkuntza >}} y el {{< segurtasuna >}}Departamento de Seguridad{{< /segurtasuna >}} de Euskadi. Los objetivos principales son promover la cultura de la ciberseguridad en la Formación Profesional, dar a conocer el trabajo que se realiza en los centros de Formación Profesional y motivar al alumnado.
